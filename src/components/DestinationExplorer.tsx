@@ -1,5 +1,5 @@
 import React from 'react';
-import { Container, Row, Col, Card, Form } from 'react-bootstrap';
+import { Container, Row, Col, Card, Form, Button } from 'react-bootstrap';
 import '../../src/styles/DestinationExplorer.css'; // Will create this later
 
 const destinations = [
